@@ -1,9 +1,9 @@
 # **Welcome to the Java-Question Wiki!**
 
-### Welcome to the Java-Question repository! This project is dedicated to providing a comprehensive collection of Java programming questions and solutions, ranging from beginner to advanced levels. Whether you're preparing for interviews, enhancing your coding skills, or contributing to open-source projects, this repository aims to be a valuable resource for Java enthusiasts.
+Welcome to the Java-Question repository! This project is dedicated to providing a comprehensive collection of Java programming questions and solutions, ranging from beginner to advanced levels. Whether you're preparing for interviews, enhancing your coding skills, or contributing to open-source projects, this repository aims to be a valuable resource for Java enthusiasts.
 
 # **📘 About Java Programming**
-### Java is a high-level, general-purpose, memory-safe, object-oriented programming language. It was designed with the principle of "write once, run anywhere," meaning that compiled Java code can run on all platforms that support Java without the need to recompile. Java applications are typically compiled to bytecode that can run on any Java Virtual Machine (JVM) regardless of the underlying computer architecture.
+Java is a high-level, general-purpose, memory-safe, object-oriented programming language. It was designed with the principle of "write once, run anywhere," meaning that compiled Java code can run on all platforms that support Java without the need to recompile. Java applications are typically compiled to bytecode that can run on any Java Virtual Machine (JVM) regardless of the underlying computer architecture.
 
 # **🧭 How to Contribute**
 1. We welcome contributions from developers of all skill levels. Here's how you can get involved:
